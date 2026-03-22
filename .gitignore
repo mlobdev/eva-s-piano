@@ -1,0 +1,46 @@
+# ==============================
+# Godot 4+ specific ignores
+# ==============================
+.godot/          
+.import/ 
+.export/
+.cache/
+
+# ==============================
+# Temporary / logs
+# ==============================
+*.tmp
+*.log
+*.swp
+*.bak
+
+# ==============================
+# Build outputs
+# ==============================
+*.pck             # Game Packages
+*.exe             # Windows builds
+*.x86_64          # Linux builds
+*.apk             # Android builds
+*.aab             # Android App Bundle
+*.zip             # Comprimidos de build
+*.so              # Librerías compiladas
+*.dll             # Windows dynamic libs
+*.dylib           # macOS dynamic libs
+
+# ==============================
+# OS specific
+# ==============================
+.DS_Store
+Thumbs.db
+
+# ==============================
+# Android
+# ==============================
+/android/
+
+# ==============================
+# IDEs / editor
+# ==============================
+.vscode/
+.idea/
+*.iml
