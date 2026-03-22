@@ -1,0 +1,16 @@
+[remap]
+
+importer="bitmap"
+type="BitMap"
+uid="uid://c43qpnp8nnae4"
+path="res://.godot/imported/left_bitmask.png-74f696b849332c33086be8af67dabde6.res"
+
+[deps]
+
+source_file="res://assets/images/keyboard/left_bitmask.png"
+dest_files=["res://.godot/imported/left_bitmask.png-74f696b849332c33086be8af67dabde6.res"]
+
+[params]
+
+create_from=0
+threshold=0.5
